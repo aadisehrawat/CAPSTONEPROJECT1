@@ -1,0 +1,7 @@
+parcel_id,weight_kg,deadline,priority,value,location_id
+P1,2,10:00,High,90,A
+P2,1,12:00,Medium,40,B
+P3,3,14:00,High,100,C
+P4,1,17:00,Low,25,D
+P5,2,11:00,Medium,65,A
+P6,4,09:30,High,110,C

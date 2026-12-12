@@ -1,0 +1,11 @@
+from,to,distance_km
+DEPOT,A,4
+DEPOT,B,6
+DEPOT,C,9
+DEPOT,D,7
+A,B,3
+A,C,6
+A,D,5
+B,C,2
+B,D,6
+C,D,3

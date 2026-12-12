@@ -1,0 +1,6 @@
+location_id,name,x,y
+DEPOT,Main Depot,0,0
+A,Customer A,2,3
+B,Customer B,5,2
+C,Customer C,7,5
+D,Customer D,1,7
